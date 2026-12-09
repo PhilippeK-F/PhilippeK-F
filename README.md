@@ -1,5 +1,3 @@
-# PhilippeK-F
-
 # 👋 Salut, moi c'est Philippe
 
 ## Data Engineer → ML Engineer
